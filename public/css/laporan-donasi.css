@@ -1,0 +1,995 @@
+/* ==========================================================================
+   LAPORAN DONASI - STYLESHEET (LAZIS PLN BATAM)
+   Ultra-ringan, Full-Width (Lebar Penuh), Responsif, & Performa Tinggi
+   ========================================================================== */
+
+/* ------------------------------------------------------------------
+   1. VARIABLES & BASE SETUP
+   ------------------------------------------------------------------ */
+:root {
+    --pln-navy: #0f172a;
+    --pln-navy-mid: #1e293b;
+    --pln-navy-light: #334155;
+    --pln-aqua: #00b4d8;
+    --pln-aqua-dark: #0077b6;
+    --pln-aqua-light: #90e0ef;
+    --pln-aqua-soft: rgba(0, 180, 216, 0.08);
+    --pln-emerald: #10b981;
+    --pln-emerald-soft: rgba(16, 185, 129, 0.1);
+    --card-shadow: 0 16px 40px -12px rgba(15, 23, 42, 0.08);
+    --card-hover-shadow: 0 24px 50px -10px rgba(0, 180, 216, 0.16);
+    --transition-smooth: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.donasi-page {
+    background-color: #f8fafc !important;
+}
+
+/* ------------------------------------------------------------------
+   2. DONASI IMPACT & STATS SECTION (FULL WIDTH)
+   ------------------------------------------------------------------ */
+.donasi-impact-section {
+    padding: 70px 0 30px;
+    background: #f8fafc;
+    position: relative;
+    width: 100%;
+}
+
+.donasi-impact-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 40px;
+    align-items: stretch;
+    width: 100%;
+}
+
+/* Impact Content (Left) */
+.donasi-impact-content {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 24px;
+    padding: 38px 42px;
+    box-shadow: var(--card-shadow);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.donasi-impact-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--pln-aqua-dark), var(--pln-aqua), var(--pln-emerald));
+}
+
+.impact-badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    background: var(--pln-aqua-soft);
+    color: var(--pln-aqua-dark);
+    font-size: 0.85rem;
+    font-weight: 700;
+    border-radius: 50px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: 1px solid rgba(0, 180, 216, 0.15);
+    width: fit-content;
+}
+
+.impact-icon-wrapper {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, rgba(0, 180, 216, 0.12) 0%, rgba(0, 119, 182, 0.18) 100%);
+    color: var(--pln-aqua-dark);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0, 180, 216, 0.15);
+}
+
+.donasi-impact-content h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--pln-navy);
+    line-height: 1.25;
+    margin-bottom: 14px;
+    letter-spacing: -0.02em;
+}
+
+.donasi-impact-content h2 span {
+    background: linear-gradient(135deg, var(--pln-aqua-dark) 0%, var(--pln-aqua) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.donasi-impact-content p {
+    font-size: 1.05rem;
+    color: #475569;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.impact-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.impact-feature-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 14px;
+    font-weight: 600;
+    color: var(--pln-navy-mid);
+    font-size: 0.92rem;
+    transition: var(--transition-smooth);
+}
+
+.impact-feature-card:hover {
+    background: #ffffff;
+    border-color: var(--pln-emerald);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.12);
+}
+
+.feature-icon-circle {
+    width: 28px;
+    height: 28px;
+    background: var(--pln-emerald-soft);
+    color: var(--pln-emerald);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+/* Stats Cards (Right) */
+.donasi-stats-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+
+.modern-stat-card {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+    border-radius: 22px;
+    padding: 28px 32px;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition-smooth);
+    position: relative;
+    overflow: hidden;
+}
+
+.modern-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--card-hover-shadow);
+    border-color: rgba(0, 180, 216, 0.3);
+}
+
+.stat-glow-accent {
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    width: 110px;
+    height: 110px;
+    background: radial-gradient(circle, rgba(0, 180, 216, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.modern-stat-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.stat-label-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.stat-icon-badge {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--pln-aqua-soft);
+    color: var(--pln-aqua-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    transition: var(--transition-smooth);
+}
+
+.modern-stat-card:hover .stat-icon-badge {
+    background: var(--pln-aqua);
+    color: #ffffff;
+    transform: scale(1.08) rotate(6deg);
+}
+
+.modern-stat-card.emerald .stat-icon-badge {
+    background: var(--pln-emerald-soft);
+    color: var(--pln-emerald);
+}
+
+.modern-stat-card.emerald:hover .stat-icon-badge {
+    background: var(--pln-emerald);
+    color: #ffffff;
+}
+
+.modern-stat-value {
+    font-size: 2.4rem;
+    font-weight: 900;
+    color: var(--pln-navy);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.modern-stat-value.highlight {
+    background: linear-gradient(135deg, var(--pln-navy) 0%, var(--pln-aqua-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.modern-stat-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.92rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.stat-sub-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 8px;
+    background: rgba(16, 185, 129, 0.12);
+    color: #059669;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border-radius: 6px;
+}
+
+/* ------------------------------------------------------------------
+   3. DONASI TABLE CARD SECTION (FULL WIDTH & LEBAR PENUH)
+   ------------------------------------------------------------------ */
+.donasi-table-section {
+    padding: 30px 0 80px;
+    background: #f8fafc;
+    width: 100%;
+}
+
+/* Container dilebarkan penuh mengikuti max-width 1340px dari .container */
+.donasi-table-container {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.donasi-table-wrapper {
+    background: #ffffff;
+    border-radius: 26px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 20px 50px -10px rgba(15, 23, 42, 0.07), 0 0 1px rgba(0, 180, 216, 0.2);
+    position: relative;
+    transition: var(--transition-smooth);
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Card Top Decorative Bar */
+.donasi-card-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: linear-gradient(90deg, #f8fafc 0%, #ffffff 100%);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.live-pulse-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #059669;
+    background: rgba(16, 185, 129, 0.1);
+    padding: 6px 14px;
+    border-radius: 50px;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.pulse-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--pln-emerald);
+    border-radius: 50%;
+    position: relative;
+}
+
+.pulse-dot::after {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    background-color: var(--pln-emerald);
+    opacity: 0.6;
+    animation: pulseRing 1.8s infinite ease-out;
+}
+
+@keyframes pulseRing {
+    0% { transform: scale(0.9); opacity: 0.8; }
+    100% { transform: scale(2.2); opacity: 0; }
+}
+
+.table-summary-counter {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #475569;
+    background: #f1f5f9;
+    padding: 6px 16px;
+    border-radius: 50px;
+}
+
+.table-summary-counter strong {
+    color: var(--pln-navy);
+}
+
+/* Card Header Body */
+.donasi-table-header {
+    padding: 34px 40px 24px;
+    text-align: center;
+}
+
+.header-icon-badge {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(135deg, var(--pln-aqua) 0%, var(--pln-aqua-dark) 100%);
+    color: #ffffff;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    box-shadow: 0 10px 24px rgba(0, 180, 216, 0.3);
+    margin-bottom: 16px;
+    transform: rotate(-3deg);
+    transition: var(--transition-smooth);
+}
+
+.donasi-table-wrapper:hover .header-icon-badge {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.donasi-table-header h3 {
+    font-size: 1.95rem;
+    font-weight: 800;
+    color: var(--pln-navy);
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+}
+
+/* Islamic Prayer Quote Box (Lebar & Proporsional) */
+.donasi-prayer-box {
+    max-width: 900px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, rgba(0, 180, 216, 0.04) 0%, rgba(16, 185, 129, 0.05) 100%);
+    border: 1px dashed rgba(0, 180, 216, 0.25);
+    border-radius: 16px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    text-align: left;
+}
+
+.prayer-icon {
+    color: var(--pln-aqua);
+    font-size: 1.25rem;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.prayer-text {
+    font-size: 0.98rem;
+    color: #475569;
+    line-height: 1.65;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ------------------------------------------------------------------
+   4. DONASI TABLE DESIGN (LEBAR PENUH & TANPA SCROLLBAR HORIZONTAL)
+   ------------------------------------------------------------------ */
+.table-responsive-modern {
+    width: 100%;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+/* Di desktop, pastikan tidak ada horizontal scroll */
+@media (min-width: 992px) {
+    .table-responsive-modern {
+        overflow-x: visible;
+    }
+}
+
+@media (max-width: 991px) {
+    .table-responsive-modern {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+.donasi-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    text-align: left;
+    table-layout: fixed; /* Kunci kolom agar proporsional dan tidak terpotong */
+}
+
+/* Kolom Proporsional */
+.donasi-table th.col-date,
+.donasi-table td.col-date {
+    width: 18%;
+}
+
+.donasi-table th.col-donor,
+.donasi-table td.col-donor {
+    width: 26%;
+}
+
+.donasi-table th.col-msg,
+.donasi-table td.col-msg {
+    width: 38%;
+}
+
+.donasi-table th.col-nominal,
+.donasi-table td.col-nominal {
+    width: 18%;
+    text-align: right;
+}
+
+.donasi-table thead tr th {
+    padding: 12px 18px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+    border: none;
+    background: transparent;
+}
+
+.donasi-table tbody tr {
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+}
+
+.donasi-table tbody tr:hover {
+    background: #f8fafc;
+    box-shadow: 0 6px 18px rgba(0, 180, 216, 0.12);
+    transform: translateY(-2px);
+}
+
+.donasi-table tbody td {
+    padding: 18px 20px;
+    vertical-align: middle;
+    border-top: 1px solid rgba(15, 23, 42, 0.05);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+.donasi-table tbody td:first-child {
+    border-left: 1px solid rgba(15, 23, 42, 0.05);
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.donasi-table tbody td:last-child {
+    border-right: 1px solid rgba(15, 23, 42, 0.05);
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+/* Row Animation When Added */
+.row-fade-in {
+    animation: tableRowFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes tableRowFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* 1. Date Column */
+.date-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #334155;
+    background: #f1f5f9;
+    padding: 7px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+.date-badge i {
+    color: var(--pln-aqua-dark);
+    font-size: 0.95rem;
+}
+
+/* 2. Donor Column with Avatar */
+.donor-identity {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.donor-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.98rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.donor-avatar.theme-blue {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: #ffffff;
+}
+
+.donor-avatar.theme-green {
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: #ffffff;
+}
+
+.donor-avatar.theme-amber {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+    color: #ffffff;
+}
+
+.donor-avatar.theme-purple {
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: #ffffff;
+}
+
+.donor-avatar.theme-navy {
+    background: linear-gradient(135deg, #0f172a, #334155);
+    color: #ffffff;
+}
+
+.donor-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.donor-name-text {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--pln-navy);
+}
+
+.donor-verified-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: #059669;
+}
+
+.donor-verified-badge i {
+    font-size: 0.78rem;
+}
+
+/* 3. Message Column (Leluasa & Nyaman Dibaca) */
+.donor-msg-bubble {
+    background: #f8fafc;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-size: 0.94rem;
+    color: #334155;
+    font-style: italic;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.donor-msg-bubble i {
+    color: var(--pln-aqua);
+    font-size: 0.85rem;
+    opacity: 0.75;
+    flex-shrink: 0;
+}
+
+.donor-msg-empty {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: #94a3b8;
+    background: rgba(148, 163, 184, 0.1);
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.donor-msg-empty i {
+    color: #cbd5e1;
+}
+
+/* 4. Nominal Column */
+.nominal-cell {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.nominal-amount {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--pln-aqua-dark);
+    letter-spacing: -0.01em;
+    display: block;
+}
+
+.nominal-status-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #059669;
+    background: rgba(16, 185, 129, 0.1);
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+/* ------------------------------------------------------------------
+   5. LOAD MORE BUTTON & CONTROLS
+   ------------------------------------------------------------------ */
+.donasi-load-wrapper {
+    text-align: center;
+    padding: 32px 40px 40px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(248, 250, 252, 0.8) 100%);
+    border-top: 1px solid rgba(15, 23, 42, 0.05);
+    margin-top: 16px;
+}
+
+.load-more-helper {
+    font-size: 0.92rem;
+    color: #64748b;
+    margin-bottom: 14px;
+    font-weight: 500;
+}
+
+.load-more-progress-track {
+    width: 260px;
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 50px;
+    margin: 0 auto 20px;
+    overflow: hidden;
+}
+
+.load-more-progress-bar {
+    height: 100%;
+    width: 5%;
+    background: linear-gradient(90deg, var(--pln-aqua), var(--pln-emerald));
+    border-radius: 50px;
+    transition: width 0.4s ease;
+}
+
+/* The Revamped Button */
+.btn-load-more {
+    position: relative;
+    background: linear-gradient(135deg, var(--pln-aqua) 0%, var(--pln-aqua-dark) 100%);
+    color: #ffffff;
+    border: none;
+    padding: 15px 38px;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 1.02rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0, 180, 216, 0.35);
+    transition: var(--transition-smooth);
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    outline: none;
+    user-select: none;
+    overflow: hidden;
+}
+
+.btn-load-more::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn-load-more:hover {
+    background: linear-gradient(135deg, #0096c7 0%, #005f73 100%);
+    box-shadow: 0 14px 32px rgba(0, 180, 216, 0.45);
+    transform: translateY(-2px);
+}
+
+.btn-load-more:hover::before {
+    left: 100%;
+}
+
+.btn-load-more:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow: 0 6px 16px rgba(0, 180, 216, 0.3);
+}
+
+.btn-load-more .btn-icon {
+    font-size: 1.05rem;
+    transition: transform 0.4s ease;
+}
+
+.btn-load-more:hover .btn-icon {
+    transform: rotate(180deg);
+}
+
+/* Loading State */
+.btn-load-more.is-loading {
+    pointer-events: none;
+    background: #64748b;
+    box-shadow: none;
+    opacity: 0.9;
+}
+
+.btn-load-more.is-loading .btn-icon {
+    animation: btnSpin 0.75s linear infinite;
+}
+
+@keyframes btnSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Completion message when all donors loaded */
+.donasi-completed-card {
+    display: none;
+    animation: tableRowFadeIn 0.4s ease forwards;
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: 50px;
+    padding: 14px 28px;
+    color: #065f46;
+    font-size: 0.95rem;
+    font-weight: 700;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+.donasi-completed-card i {
+    color: var(--pln-emerald);
+    font-size: 1.15rem;
+}
+
+/* ------------------------------------------------------------------
+   6. RESPONSIVE DESIGN (PERFECT ON ALL DEVICES)
+   ------------------------------------------------------------------ */
+@media (max-width: 1200px) {
+    .donasi-table-wrapper {
+        border-radius: 22px;
+    }
+    
+    .table-responsive-modern {
+        padding: 0 24px;
+    }
+}
+
+@media (max-width: 992px) {
+    .donasi-impact-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .impact-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .donasi-card-topbar {
+        padding: 16px 24px;
+    }
+    
+    .donasi-table-header {
+        padding: 28px 24px 20px;
+    }
+    
+    .donasi-table {
+        min-width: 820px; /* Di tablet bila di bawah 992px tetap rapi dengan scroll halus */
+    }
+}
+
+@media (max-width: 768px) {
+    .donasi-impact-content {
+        padding: 24px 20px;
+    }
+    
+    .donasi-impact-content h2 {
+        font-size: 1.7rem;
+    }
+    
+    .modern-stat-value {
+        font-size: 1.85rem;
+    }
+    
+    .donasi-table-wrapper {
+        border-radius: 20px;
+    }
+    
+    .donasi-card-topbar {
+        padding: 14px 18px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .donasi-table-header {
+        padding: 24px 16px 18px;
+    }
+    
+    .donasi-table-header h3 {
+        font-size: 1.45rem;
+    }
+    
+    .table-responsive-modern {
+        padding: 0 14px;
+    }
+    
+    .donasi-table thead {
+        display: none; /* Hide tabular header on small mobile */
+    }
+    
+    .donasi-table, 
+    .donasi-table tbody, 
+    .donasi-table tr, 
+    .donasi-table td {
+        display: block;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+    
+    .donasi-table tbody tr {
+        margin-bottom: 16px;
+        padding: 16px;
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: 18px;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+    
+    .donasi-table tbody td {
+        padding: 8px 0;
+        border: none !important;
+        border-radius: 0 !important;
+    }
+    
+    .donasi-table tbody td.nominal-cell {
+        text-align: left;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px dashed #e2e8f0 !important;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    .donor-msg-bubble {
+        max-width: 100%;
+    }
+}
+
+/* ------------------------------------------------------------------
+   8. CLEAN HERO PICTURE & COMPONENT STYLING (SEPARATED CSS)
+   ------------------------------------------------------------------ */
+.hero-picture-wrap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    display: block;
+}
+
+.hero-picture-wrap .hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Active Dropdown Header Link */
+.pln-nav-links .nav-item-dropdown .dropbtn.nav-active-highlight {
+    color: var(--pln-aqua-light) !important;
+}
+
+/* Bottom CTA Section Box */
+.donasi-page .berita-cta-section .cta-box {
+    background: linear-gradient(135deg, #0c2d4e 0%, #0077b6 100%);
+}
+
+/* Page Footer */
+.donasi-page .penyaluran-footer {
+    background: #0f172a;
+    padding: 30px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Progress bar default width */
+.donasi-load-wrapper .load-more-progress-bar.initial-width {
+    width: 15%;
+}
+

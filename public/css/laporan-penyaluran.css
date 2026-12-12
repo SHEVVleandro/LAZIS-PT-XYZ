@@ -1,0 +1,689 @@
+/* ==========================================================================
+   LAPORAN PENYALURAN — Stylesheet (v3 — Selaras dengan lazis-new.css & berita.css)
+   ========================================================================== */
+
+/* ------------------------------------------------------------------
+   BACKGROUND FIX: pastikan body halaman ini putih bukan navy gelap
+   ------------------------------------------------------------------ */
+body.penyaluran-page {
+    background: #ffffff !important;
+}
+
+/* ------------------------------------------------------------------
+   STATS RINGKASAN DAMPAK — di bawah hero, bukan menumpuk
+   ------------------------------------------------------------------ */
+.lp-stats-section {
+    background: #f8fafc;
+    padding: 64px 0;
+    border-bottom: 1px solid rgba(15,23,42,0.06);
+}
+
+.lp-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.lp-stat-card {
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 20px;
+    padding: 32px 20px;
+    text-align: center;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.05);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.lp-stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 4px;
+    background: linear-gradient(90deg, #0077b6, #00b4d8);
+    border-radius: 20px 20px 0 0;
+}
+
+.lp-stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 180, 216, 0.14);
+    border-color: #00b4d8;
+}
+
+.lp-stat-icon {
+    width: 64px;
+    height: 64px;
+    background: rgba(0, 180, 216, 0.1);
+    color: #00b4d8;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin: 0 auto 18px;
+    transition: all 0.3s ease;
+}
+
+.lp-stat-card:hover .lp-stat-icon {
+    background: #00b4d8;
+    color: #fff;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.lp-stat-value {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #0f172a;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+}
+
+.lp-stat-label {
+    font-size: 1rem;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* ------------------------------------------------------------------
+   SECTION HEADER PENYALURAN (sama pola seperti berita.blade.php)
+   ------------------------------------------------------------------ */
+.section-header-penyaluran {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 50px auto;
+}
+
+.section-header-penyaluran h2 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #0f172a;
+    margin-bottom: 14px;
+    line-height: 1.2;
+}
+
+.section-header-penyaluran h2 span { color: #00b4d8; }
+
+.section-header-penyaluran p {
+    font-size: 1.15rem;
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* ------------------------------------------------------------------
+   FEATURED SECTION — Penyaluran Unggulan
+   ------------------------------------------------------------------ */
+.penyaluran-featured-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.penyaluran-featured-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+/* — Featured Main Card */
+.penyaluran-featured-main {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.penyaluran-featured-main:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 55px rgba(0, 180, 216, 0.13);
+}
+
+.penyaluran-featured-img {
+    position: relative;
+    height: 310px;
+    overflow: hidden;
+}
+
+.penyaluran-featured-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.penyaluran-featured-main:hover .penyaluran-featured-img img {
+    transform: scale(1.05);
+}
+
+.featured-penyaluran-badge {
+    position: absolute;
+    top: 16px; left: 16px;
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: #fff;
+    padding: 7px 18px;
+    border-radius: 9999px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.penyaluran-featured-body {
+    padding: 28px 30px 32px;
+}
+
+.penyaluran-featured-body .penyaluran-badge-label {
+    display: inline-block;
+    padding: 5px 16px;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.penyaluran-featured-body h2 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.penyaluran-featured-body p {
+    font-size: 1.05rem;
+    color: #64748b;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.penyaluran-impact-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.penyaluran-impact-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(0, 180, 216, 0.08);
+    border: 1px solid rgba(0, 180, 216, 0.25);
+    border-radius: 9999px;
+    padding: 7px 16px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0077b6;
+}
+
+.penyaluran-impact-chip i { color: #00b4d8; }
+
+.penyaluran-meta {
+    font-size: 1rem;
+    color: #64748b;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.penyaluran-meta i { color: #00b4d8; }
+
+/* — Side Cards */
+.penyaluran-side {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.penyaluran-side-card {
+    display: flex;
+    gap: 0;
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+    transition: all 0.3s ease;
+}
+
+.penyaluran-side-card:hover {
+    border-color: rgba(0, 180, 216, 0.35);
+    box-shadow: 0 12px 30px rgba(0, 180, 216, 0.1);
+    transform: translateX(4px);
+}
+
+.penyaluran-side-img {
+    width: 115px;
+    min-width: 115px;
+    overflow: hidden;
+}
+
+.penyaluran-side-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.penyaluran-side-card:hover .penyaluran-side-img img {
+    transform: scale(1.07);
+}
+
+.penyaluran-side-body {
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.penyaluran-side-body .penyaluran-meta {
+    font-size: 0.88rem;
+    margin-bottom: 4px;
+}
+
+.penyaluran-side-body h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.4;
+    margin: 0 0 8px;
+}
+
+/* Buttons */
+.btn-penyaluran-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: #fff;
+    padding: 13px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0, 180, 216, 0.35);
+    transition: all 0.3s ease;
+}
+
+.btn-penyaluran-main:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0, 180, 216, 0.5);
+}
+
+.btn-penyaluran-side {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #00b4d8;
+    text-decoration: none;
+    transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.btn-penyaluran-side:hover { gap: 9px; color: #0077b6; }
+
+/* Badge warna per kategori */
+.bg-penyaluran  { background: #00b4d8; }
+.bg-pendidikan  { background: #f39c12; }
+.bg-kesehatan   { background: #27ae60; }
+.bg-ekonomi     { background: #8e44ad; }
+.bg-dakwah      { background: #2980b9; }
+.bg-kemanusiaan { background: #e74c3c; }
+
+/* ------------------------------------------------------------------
+   FILTER SECTION
+   ------------------------------------------------------------------ */
+.penyaluran-filter-section {
+    background: #f8fafc;
+    padding: 28px 0;
+    border-top: 1px solid rgba(15, 23, 42, 0.06);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.penyaluran-filter-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.penyaluran-filter-btn {
+    background: #fff;
+    border: 1.5px solid rgba(15, 23, 42, 0.12);
+    padding: 10px 24px;
+    border-radius: 9999px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: 'Outfit', sans-serif;
+}
+
+.penyaluran-filter-btn:hover,
+.penyaluran-filter-btn.active {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: #fff;
+    border-color: transparent;
+    box-shadow: 0 4px 15px rgba(0, 180, 216, 0.28);
+}
+
+/* ------------------------------------------------------------------
+   GRID KARTU PENYALURAN
+   ------------------------------------------------------------------ */
+.penyaluran-list-section {
+    padding: 70px 0 80px;
+    background: #ffffff;
+}
+
+.penyaluran-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.penyaluran-card {
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    display: flex;
+    flex-direction: column;
+}
+
+.penyaluran-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 180, 216, 0.12);
+    border-color: rgba(0, 180, 216, 0.3);
+}
+
+.penyaluran-card-img {
+    height: 210px;
+    position: relative;
+    overflow: hidden;
+}
+
+.penyaluran-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.penyaluran-card:hover .penyaluran-card-img img { transform: scale(1.07); }
+
+.penyaluran-card-badge-wrap {
+    position: absolute;
+    top: 14px; left: 14px;
+    z-index: 2;
+}
+
+.penyaluran-card-badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 9999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.penyaluran-card-body {
+    padding: 22px 24px 24px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.penyaluran-card-body h3 {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.penyaluran-card-body h3 a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.penyaluran-card-body h3 a:hover { color: #00b4d8; }
+
+.penyaluran-card-body p {
+    font-size: 0.98rem;
+    color: #64748b;
+    line-height: 1.65;
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+.penyaluran-card-impact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid rgba(0, 180, 216, 0.15);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-top: auto;
+}
+
+.penyaluran-impact-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #0077b6;
+}
+
+.penyaluran-impact-item i { color: #00b4d8; }
+
+/* ------------------------------------------------------------------
+   CTA SECTION
+   ------------------------------------------------------------------ */
+.penyaluran-cta-section {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.penyaluran-cta-box {
+    background: linear-gradient(135deg, #0f3460 0%, #0077b6 50%, #00b4d8 100%);
+    border-radius: 24px;
+    padding: 60px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    box-shadow: 0 20px 60px rgba(0, 119, 182, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.penyaluran-cta-box::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 280px; height: 280px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+    pointer-events: none;
+}
+
+.penyaluran-cta-box::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: 60px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+    pointer-events: none;
+}
+
+.penyaluran-cta-content {
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.penyaluran-cta-content .cta-icon-top {
+    font-size: 2.5rem;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 16px;
+    display: block;
+}
+
+.penyaluran-cta-content h2 {
+    font-size: 2.1rem;
+    font-weight: 900;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.penyaluran-cta-content h2 span { color: #caf0f8; }
+
+.penyaluran-cta-content p {
+    font-size: 1.05rem;
+    opacity: 0.88;
+    line-height: 1.65;
+    max-width: 520px;
+}
+
+.penyaluran-cta-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.penyaluran-cta-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    color: #0077b6;
+    padding: 15px 32px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    text-align: center;
+    justify-content: center;
+}
+
+.penyaluran-cta-btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.2);
+}
+
+.penyaluran-cta-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.15);
+    border: 1.5px solid rgba(255,255,255,0.5);
+    color: #fff;
+    padding: 15px 32px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    text-decoration: none;
+    backdrop-filter: blur(6px);
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    text-align: center;
+    justify-content: center;
+}
+
+.penyaluran-cta-btn-outline:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-3px);
+}
+
+/* ------------------------------------------------------------------
+   FOOTER
+   ------------------------------------------------------------------ */
+.penyaluran-footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 28px 0;
+    font-size: 1rem;
+}
+
+/* ------------------------------------------------------------------
+   REVEAL ANIMATIONS (selaras dengan halaman lain)
+   ------------------------------------------------------------------ */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-scale.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.delay-100 { transition-delay: 0.1s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }
+
+/* ------------------------------------------------------------------
+   RESPONSIVE
+   ------------------------------------------------------------------ */
+@media (max-width: 1100px) {
+    .lp-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .penyaluran-featured-grid {
+        grid-template-columns: 1fr;
+    }
+    .penyaluran-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .penyaluran-cta-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 28px;
+    }
+    .penyaluran-cta-content p { max-width: 100%; }
+    .penyaluran-cta-buttons { width: 100%; }
+    .penyaluran-cta-btn-primary,
+    .penyaluran-cta-btn-outline { width: 100%; }
+}
+
+@media (max-width: 600px) {
+    .lp-stats-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .penyaluran-grid { grid-template-columns: 1fr; }
+    .section-header-penyaluran h2 { font-size: 2rem; }
+}

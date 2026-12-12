@@ -1,0 +1,578 @@
+/* ==========================================================================
+   KONTAK PAGE — Dedicated Styles
+   ========================================================================== */
+
+/* ---- KONTAK INFO SECTION ---- */
+.kontak-info-section {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.kontak-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.kontak-card {
+    background: white;
+    border-radius: 20px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+    border-bottom: 4px solid #e2e8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.kontak-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,180,216,0.15);
+    border-color: var(--pln-aqua);
+}
+
+.kontak-card-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin-bottom: 8px;
+}
+
+.kontak-icon-wa  { background: linear-gradient(135deg,rgba(0,180,216,0.15),rgba(103,232,249,0.1)); color: #00b4d8; }
+.kontak-icon-email { background: linear-gradient(135deg,rgba(16,185,129,0.15),rgba(52,211,153,0.1)); color: #10b981; }
+.kontak-icon-phone { background: linear-gradient(135deg,rgba(139,92,246,0.15),rgba(167,139,250,0.1)); color: #8b5cf6; }
+.kontak-icon-map   { background: linear-gradient(135deg,rgba(245,158,11,0.15),rgba(251,191,36,0.1)); color: #f59e0b; }
+
+.kontak-card h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.kontak-card p {
+    font-size: 0.9rem;
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.kontak-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    margin-top: 4px;
+}
+.kontak-card-link:hover { opacity: 0.8; }
+
+.kontak-link-wa    { color: #00b4d8; }
+.kontak-link-email { color: #10b981; }
+.kontak-link-phone { color: #8b5cf6; }
+.kontak-link-map   { color: #f59e0b; cursor: default; }
+
+.kontak-card-tag {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-top: 6px;
+}
+.kontak-tag-wa    { background: rgba(0,180,216,0.1); color: #00b4d8; }
+.kontak-tag-email { background: rgba(16,185,129,0.1); color: #10b981; }
+.kontak-tag-phone { background: rgba(139,92,246,0.1); color: #8b5cf6; }
+.kontak-tag-map   { background: rgba(245,158,11,0.1); color: #f59e0b; }
+
+/* ---- FORM + INFO GRID ---- */
+.kontak-main-section {
+    padding: 80px 0;
+    background: white;
+}
+
+.kontak-main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+/* Form */
+.kontak-form-header h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 8px 0;
+}
+.kontak-form-header h2 span { color: var(--pln-aqua); }
+.kontak-form-header p { color: #64748b; margin: 0; }
+
+.kontak-form {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.kontak-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.kontak-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.kontak-form-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.kontak-form-group label i { color: var(--pln-aqua); }
+
+.kontak-form-group input,
+.kontak-form-group select,
+.kontak-form-group textarea {
+    padding: 13px 16px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1rem;
+    color: #0f172a;
+    background: #f8fafc;
+    outline: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    resize: vertical;
+}
+
+.kontak-form-group input:focus,
+.kontak-form-group select:focus,
+.kontak-form-group textarea:focus {
+    border-color: var(--pln-aqua);
+    box-shadow: 0 0 0 4px rgba(0,180,216,0.1);
+    background: white;
+}
+
+.btn-kontak-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--pln-aqua), #0077a8);
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-family: 'Outfit', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 6px 24px rgba(0,180,216,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-kontak-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 36px rgba(0,180,216,0.45);
+}
+
+.kontak-form-note {
+    font-size: 0.82rem;
+    color: #94a3b8;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 0;
+}
+
+/* Info Wrap */
+.kontak-info-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Jam Operasional */
+.kontak-hours-card {
+    background: #f8fafc;
+    border-radius: 20px;
+    padding: 28px;
+    border: 1.5px solid #e2e8f0;
+}
+
+.kontak-hours-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.kontak-hours-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(0,180,216,0.15), rgba(103,232,249,0.1));
+    color: var(--pln-aqua);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.kontak-hours-header h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.kontak-hours-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.kontak-hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+    color: #374151;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.kontak-hours-row:last-child { border-bottom: none; padding-bottom: 0; }
+
+.kontak-hours-time {
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: #f1f5f9;
+    color: #475569;
+}
+.kontak-hours-time.open   { background: rgba(16,185,129,0.12); color: #10b981; }
+.kontak-hours-time.closed { background: rgba(239,68,68,0.1); color: #ef4444; }
+
+.kontak-hours-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 10px 16px;
+    background: white;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    border: 1px solid #e2e8f0;
+}
+.kontak-hours-badge i { font-size: 0.6rem; }
+
+/* Sosmed */
+.kontak-sosmed-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    border: 1.5px solid #e2e8f0;
+}
+.kontak-sosmed-card h4 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.kontak-sosmed-card h4 i { color: var(--pln-aqua); }
+.kontak-sosmed-card p { font-size: 0.88rem; color: #64748b; margin: 0 0 18px 0; }
+
+.kontak-sosmed-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.kontak-sosmed-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    transition: all 0.25s ease;
+}
+.kontak-sosmed-btn i { font-size: 1.1rem; }
+.kontak-sosmed-btn:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.08); color: white; border-color: transparent; }
+.sosmed-ig:hover { background: #E1306C; }
+.sosmed-fb:hover { background: #1877F2; }
+.sosmed-yt:hover { background: #FF0000; }
+.sosmed-tw:hover { background: #1DA1F2; }
+
+/* Map */
+.kontak-map-card {
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1.5px solid #e2e8f0;
+}
+
+.kontak-map-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 20px;
+    background: #f8fafc;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151;
+    border-bottom: 1px solid #e2e8f0;
+}
+.kontak-map-header i { color: var(--pln-aqua); font-size: 1.1rem; }
+
+.kontak-map-embed {
+    width: 100%;
+    height: 220px;
+    background: #e2e8f0;
+}
+.kontak-map-embed iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.kontak-map-open {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px;
+    background: white;
+    color: var(--pln-aqua);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-top: 1px solid #e2e8f0;
+    transition: background 0.2s ease;
+}
+.kontak-map-open:hover { background: #f0fbff; }
+
+/* ---- FAQ SECTION ---- */
+.kontak-faq-section {
+    padding: 80px 0;
+    background: #f8fafc;
+}
+
+.faq-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 48px;
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.faq-item {
+    background: white;
+    border-radius: 16px;
+    border: 1.5px solid #e2e8f0;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.faq-item:hover { border-color: var(--pln-aqua); }
+.faq-item.active { border-color: var(--pln-aqua); box-shadow: 0 8px 30px rgba(0,180,216,0.12); }
+
+.faq-q {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+.faq-q > i:first-child { color: var(--pln-aqua); font-size: 1.1rem; flex-shrink: 0; }
+.faq-q > span { flex: 1; }
+.faq-arrow {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+.faq-item.active .faq-arrow { transform: rotate(180deg); color: var(--pln-aqua); }
+
+.faq-a {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 24px;
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.8;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+    border-top: 0px solid transparent;
+}
+.faq-item.active .faq-a {
+    max-height: 200px;
+    padding: 16px 24px 20px 54px;
+    border-top: 1px solid #f1f5f9;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 1024px) {
+    .kontak-cards-grid { grid-template-columns: repeat(2, 1fr); }
+    .kontak-main-grid  { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 640px) {
+    .kontak-cards-grid  { grid-template-columns: 1fr; }
+    .kontak-form-row    { grid-template-columns: 1fr; }
+    .kontak-sosmed-links { grid-template-columns: 1fr 1fr; }
+    .faq-q { font-size: 0.95rem; }
+}
+
+/* ---- PREMIUM AESTHETIC ENHANCEMENTS ---- */
+
+/* Main Section Decorative Background */
+.kontak-main-section {
+    position: relative;
+    background: linear-gradient(180deg, #f8fafc 0%, white 100%);
+    overflow: hidden;
+}
+.kontak-main-section::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(0,180,216,0.08) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+.kontak-main-section::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(16,185,129,0.06) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+    z-index: 0;
+}
+.kontak-main-grid {
+    position: relative;
+    z-index: 1;
+}
+
+/* Glassmorphism & Shadow Upgrades */
+.kontak-form-wrap {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.05), 
+                inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.kontak-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+}
+.kontak-card:hover {
+    box-shadow: 0 25px 45px -12px rgba(0,180,216,0.2), 
+                0 0 0 1.5px var(--pln-aqua);
+    border-color: transparent;
+}
+
+/* Map Card Effects */
+.map-hover-effect {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    background: rgba(255, 255, 255, 0.95);
+}
+.map-hover-effect:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px -12px rgba(0, 180, 216, 0.25);
+    border: 1px solid var(--pln-aqua);
+}
+
+/* Map Pulse Animation */
+@keyframes mapPulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.3); opacity: 0.7; }
+    100% { transform: scale(1); opacity: 1; }
+}
+.map-pulse {
+    animation: mapPulse 2s infinite;
+    display: inline-block;
+    color: #ef4444 !important; /* Make the marker red */
+}
+
+/* Form Wrap Enhancements */
+.kontak-form-wrap {
+    background: white;
+    padding: 36px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.08);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.kontak-form-wrap::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--pln-aqua), #10b981);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.kontak-form-wrap:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px -10px rgba(0, 180, 216, 0.15);
+}
+.kontak-form-wrap:hover::before {
+    opacity: 1;
+}
+
+/* Hours & Social Card Enhancements */
+.kontak-hours-card, .kontak-sosmed-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.kontak-hours-card:hover, .kontak-sosmed-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px -10px rgba(0,0,0,0.08);
+}
+
+
